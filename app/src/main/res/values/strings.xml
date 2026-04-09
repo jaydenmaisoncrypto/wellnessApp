@@ -1,0 +1,82 @@
+<resources>
+    <string name="app_name">WellnessApp_Jayden</string>
+    <string name="nutrition_advice">Good nutrition isn’t about strict diets or cutting out
+    everything you enjoy—it’s about building sustainable habits that support your body and mind
+    every day. Start by focusing on balance: include a variety of whole foods like fruits,
+    vegetables, lean proteins, whole grains, and healthy fats in your meals. These provide
+    essential nutrients that fuel your energy, improve focus, and support overall health.
+    </string>
+
+    <string name="meditation">
+        Meditation is your space to slow down, breathe, and reconnect with yourself. In a world
+        that moves quickly, this is your time to simply be—no pressure, no expectations.Start by
+        finding a comfortable position. Gently close your eyes or soften your gaze. Bring your
+        attention to your breath—notice the inhale, and the exhale. There’s no need to change it;
+        just observe it as it flows naturally.Thoughts may come and go, and that’s okay.
+        Instead of pushing them away, acknowledge them and gently return your focus to your breath.
+        Each time you do this, you’re strengthening your awareness and inner calm.
+    </string>
+
+    <string name="hydration_alert">
+        Your body needs water to stay energized, focused, and functioning at its best. Even mild
+        dehydration can affect your mood, concentration, and overall wellbeing.
+
+Take a moment to sip some water—your body will thank you.
+
+Staying hydrated helps to:
+
+Boost energy levels
+Support digestion
+Improve skin health
+Regulate body temperature
+
+Don’t wait until you feel thirsty—make hydration a habit throughout your day. Small, consistent
+        sips can make a big difference.
+
+Grab your water, take a sip, and keep going strong
+    </string>
+
+    <string name="start_exercice">
+        This is your time to energize your body and clear your mind. Whether it’s a quick stretch or a full workout, every movement counts.
+
+Start where you are. You don’t need to be perfect—you just need to begin.
+
+Exercise helps you:
+
+Build strength and endurance
+Boost your mood and reduce stress
+Improve focus and energy levels
+Support long-term health
+
+Listen to your body and move at your own pace. It’s okay to take breaks, modify movements, or go slower—progress is progress.
+
+Remember, consistency matters more than intensity. Showing up today is already a win.
+
+Take a deep breath, press start, and let’s do this
+    </string>
+
+    <string name="daily_motivation">
+        Every day is a new opportunity to take care of yourself—one small step at a time.
+
+You don’t have to do everything perfectly. What matters is that you show up. Whether it’s choosing a healthier meal, taking a short walk, drinking more water, or simply taking a moment to breathe—you’re making progress.
+
+Some days will feel easier than others, and that’s okay. Growth isn’t always visible, but every positive choice adds up over time.
+
+Be kind to yourself. Celebrate the little wins. Keep going, even when it feels slow.
+    </string>
+    
+    <string name="healthy_Recipies">
+        Eating well doesn’t have to be complicated. Discover simple, delicious recipes that nourish your body and fit into your daily routine.
+
+From quick breakfasts to satisfying dinners, each recipe is designed to give you the nutrients you need—without sacrificing flavor. Fresh ingredients, balanced portions, and easy steps make healthy cooking enjoyable and accessible for everyone.
+
+What you’ll find here:
+
+Wholesome, easy-to-follow recipes
+Balanced meals with proteins, healthy fats, and whole carbs
+Options for different lifestyles and preferences
+Quick meals for busy days
+
+Healthy eating is about making better choices, not perfect ones. Try something new, experiment with flavors, and enjoy the process of cooking for yourself and your loved ones.
+    </string>
+</resources>
